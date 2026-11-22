@@ -663,8 +663,8 @@ if (chatSuggestions) {
 /* ── Hero Role Typing Effect ──────────────────────────────── */
 (function typingEffect() {
     const roles = [
-        'Full Stack Developer',
-        'AI Engineer',
+        'Engineering Student',
+        'AI Practitioner ',
         'ML Practitioner',
     ];
     const el = document.querySelector('.hero-role strong');
